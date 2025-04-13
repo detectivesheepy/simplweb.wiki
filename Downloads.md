@@ -1,0 +1,1 @@
+[Click here to download the current version of Simplweb for Windows.](https://drive.google.com/uc?export=download&id=14R2fd6ZzCqwoJV4_pKzVDkmfsFUQKI1i)
